@@ -3527,6 +3527,8 @@ button:focus-visible {
     .hero-home .hero-trust {
         margin-top: 40px;
     }
+}
+
 .company-numbers .numbers-heading h2 {
     color: #FFFFFF !important;
 }
@@ -3946,3 +3948,114 @@ html.cm-motion-enabled [data-cm-reveal].cm-is-visible {
     }
 }
 
+
+/* --- Selo "PRODUTO PRINCIPAL" ---
+   Antes: top + bottom definidos ao mesmo tempo esticavam o selo
+   pelo card inteiro (retângulo azul no meio da imagem no celular).
+   Agora: ancorado só embaixo, com o tamanho do próprio texto. */
+.featured-service-badge {
+    top: auto;
+    right: auto;
+    bottom: 15px;
+    left: 15px;
+    width: auto;
+    height: auto;
+    max-width: calc(100% - 30px);
+    line-height: 1;
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .featured-service-badge {
+        bottom: 12px;
+        left: 12px;
+        padding: 7px 10px;
+        font-size: 9.5px;
+    }
+}
+
+/* --- Base mais estável no celular --- */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    -webkit-tap-highlight-color: transparent;
+    overflow-wrap: break-word;
+}
+
+/* --- Áreas de toque --- */
+.pole-dots button {
+    position: relative;
+}
+
+.pole-dots button::after {
+    content: "";
+    position: absolute;
+    inset: -18px -7px;
+}
+
+.footer-contact-link {
+    min-height: 44px;
+}
+
+@media (pointer: coarse) {
+    .footer-social a {
+        width: 44px;
+        height: 44px;
+    }
+
+    .service-link {
+        min-height: 44px;
+    }
+}
+
+/* --- Contraste --- */
+.footer-bottom p,
+.footer-bottom-inner p {
+    color: rgba(255, 255, 255, 0.66);
+}
+
+:root {
+    --gray: #606775;
+}
+
+/* --- WhatsApp flutuante respeita a área segura do celular --- */
+.whatsapp-float {
+    right: max(22px, env(safe-area-inset-right));
+    bottom: max(22px, env(safe-area-inset-bottom));
+}
+
+@media (max-width: 480px) {
+    .whatsapp-float {
+        width: 54px;
+        height: 54px;
+        font-size: 25px;
+    }
+}
+
+/* --- Cabeçalho com sombra discreta ao rolar --- */
+.header {
+    transition: box-shadow 250ms ease;
+}
+
+.header.is-scrolled {
+    box-shadow: 0 6px 22px rgba(7, 20, 38, 0.22);
+}
+
+/* --- Feedback ao tocar (celular não tem hover) --- */
+@media (hover: none) {
+    .btn:active,
+    .nav-button:active,
+    .service-link:active {
+        transform: scale(0.98);
+    }
+}
+
+/* --- Rolagem suave só para quem não pediu menos movimento --- */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
