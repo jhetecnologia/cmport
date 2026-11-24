@@ -394,8 +394,23 @@ document.addEventListener("DOMContentLoaded", function () {
             function (entries, observerInstance) {
                 entries.forEach(function (entry) {
                     if (entry.isIntersecting) {
-                        entry.target.classList.add("cm-is-visible");
-                        observerInstance.unobserve(entry.target);
+                        const target = entry.target;
+
+                        target.classList.add("cm-is-visible");
+                        observerInstance.unobserve(target);
+
+                        // Terminada a entrada, remove o estado de animação:
+                        // o hover dos cards volta ao normal (sem atraso)
+                        // e o navegador libera a memória de animação.
+                        target.addEventListener("transitionend", function release(event) {
+                            if (event.target !== target || event.propertyName !== "opacity") {
+                                return;
+                            }
+
+                            target.removeEventListener("transitionend", release);
+                            target.removeAttribute("data-cm-reveal");
+                            target.style.removeProperty("--cm-reveal-delay");
+                        });
                     }
                 });
             },
@@ -493,3 +508,29 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 });
 
+
+/* ==========================================
+   CABEÇALHO - SOMBRA AO ROLAR
+   ========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+    const header = document.querySelector(".header");
+
+    if (!header) return;
+
+    let ticking = false;
+
+    function updateHeader() {
+        header.classList.toggle("is-scrolled", window.scrollY > 8);
+        ticking = false;
+    }
+
+    window.addEventListener("scroll", function () {
+        if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(updateHeader);
+        }
+    }, { passive: true });
+
+    updateHeader();
+});
