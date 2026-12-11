@@ -4059,3 +4059,102 @@ body {
         scroll-behavior: smooth;
     }
 }
+
+
+/* =========================================
+   CMPORT - ATUALIZAÇÃO DA PALETA OFICIAL
+   ========================================= */
+
+:root {
+    --navy: #234465;
+    --navy-dark: #1B354F;
+    --navy-light: #2D5578;
+
+    --blue: #00A8FF;
+    --blue-dark: #0089D1;
+    --blue-light: #66CCFF;
+
+    --gray: #6B7280;
+    --gray-light: #A1A7B0;
+    --ice: #F4F6FA;
+    --white: #FFFFFF;
+    --black: #111111;
+
+    --shadow-sm: 0 6px 20px rgba(27, 53, 79, 0.06);
+    --shadow: 0 16px 40px rgba(27, 53, 79, 0.09);
+    --shadow-lg: 0 24px 60px rgba(27, 53, 79, 0.14);
+}
+
+/* Cabeçalhos e fundos principais */
+.header,
+.site-header,
+.hero,
+.page-hero {
+    background-color: #1B354F !important;
+}
+
+/* Gradientes dos banners */
+.hero,
+.page-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(27, 53, 79, 0.96) 0%,
+            rgba(35, 68, 101, 0.88) 48%,
+            rgba(35, 68, 101, 0.66) 100%
+        ),
+        url("Imagens/security-service-hero-img-bg.jpg") !important;
+}
+
+/* Sobre a empresa */
+.about-intro-visual {
+    background: linear-gradient(145deg, #234465, #2D5578) !important;
+}
+
+.about-highlight {
+    background: linear-gradient(145deg, #1B354F, #2D5578) !important;
+}
+
+/* Botões principais */
+.btn-primary,
+.nav-button {
+    background-color: #234465 !important;
+    color: #FFFFFF !important;
+}
+
+.btn-primary:hover,
+.nav-button:hover {
+    background-color: #1B354F !important;
+}
+
+/* Identificação das seções */
+.section-label,
+.service-category {
+    color: #234465 !important;
+}
+
+/* Interfone ilustrativo */
+.intercom-phone {
+    border-color: #234465 !important;
+}
+
+.intercom-phone-top {
+    background-color: #234465 !important;
+}
+
+/* Elementos de destaque */
+.featured-service-card {
+    border-color: rgba(0, 168, 255, 0.35);
+}
+
+/* Foco de navegação */
+a:focus-visible,
+button:focus-visible {
+    outline-color: #00A8FF !important;
+}
+
+/* Sombras */
+.header.is-scrolled {
+    box-shadow: 0 6px 22px rgba(27, 53, 79, 0.22);
+}
+
