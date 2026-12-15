@@ -1,9 +1,3 @@
-/* =========================================================
-   CMPORT - SISTEMAS ELETRÔNICOS DE SEGURANÇA
-   CSS PRINCIPAL (index, serviços, quem-somos, contato)
-========================================================= */
-
-/* 01. VARIÁVEIS */
 :root {
     --navy: #0B1F3B;
     --navy-dark: #071426;
@@ -4158,3 +4152,67 @@ button:focus-visible {
     box-shadow: 0 6px 22px rgba(27, 53, 79, 0.22);
 }
 
+
+/* =========================================
+   CMPORT - CORREÇÃO FINAL DE CONTRASTE
+   ========================================= */
+
+/* Títulos em fundos escuros */
+.hero h1,
+.page-hero h1,
+.page-hero h2,
+.other-solutions h2,
+.maintenance h2,
+.maintenance-section h2,
+.company-numbers h2,
+.pole-section h2,
+.pole-content h2,
+.cta-content h2,
+.final-cta-content h2 {
+    color: #FFFFFF !important;
+}
+
+/* Identificações de seção em fundos escuros */
+.hero .section-label,
+.page-hero .section-label,
+.other-solutions .section-label,
+.maintenance .section-label,
+.maintenance-section .section-label,
+.company-numbers .section-label,
+.pole-section .section-label,
+.pole-content .section-label,
+.cta-content .section-label,
+.final-cta-content .section-label {
+    color: #66CCFF !important;
+}
+
+/* Títulos em fundos claros */
+.intro h2,
+.intro-section h2,
+.services h2,
+.solutions-section h2,
+.why-cmport h2,
+.contact-section h2,
+.contact-services h2,
+.integrated-project h2,
+.app-section h2,
+.smart-sampa-section h2,
+.inspection-section h2,
+.about-mission h2 {
+    color: #234465;
+}
+
+/* Identificação das seções claras */
+.intro .section-label,
+.intro-section .section-label,
+.services .section-label,
+.solutions-section .section-label,
+.why-cmport .section-label,
+.contact-section .section-label,
+.contact-services .section-label,
+.integrated-project .section-label,
+.app-section .section-label,
+.smart-sampa-section .section-label,
+.inspection-section .section-label {
+    color: #234465;
+}
