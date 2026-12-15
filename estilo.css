@@ -3608,7 +3608,7 @@ button:focus-visible {
     justify-content: center;
     min-height: 350px;
     border-radius: 28px;
-    background: linear-gradient(145deg, var(--navy), #153c65);
+    background: linear-gradient(145deg, #234465, #1B354F);
 }
 
 .about-visual-card {
@@ -3743,7 +3743,7 @@ button:focus-visible {
     min-height: 350px;
     padding: 30px;
     border-radius: 28px;
-    background: linear-gradient(145deg, #071426, #153c65);
+    background: linear-gradient(145deg, #1B354F, #234465);
     color: #fff;
     text-align: center;
 }
@@ -4121,10 +4121,27 @@ body {
     background-color: #1B354F !important;
 }
 
-/* Identificação das seções */
+/* Identificação das seções
+   Em fundos claros, mantém o azul principal.
+   Em fundos escuros, usa azul claro para garantir contraste. */
 .section-label,
 .service-category {
-    color: #234465 !important;
+    color: #234465;
+}
+
+.hero .section-label,
+.page-hero .section-label,
+.other-solutions .section-label,
+.maintenance .section-label,
+.maintenance-section .section-label,
+.company-numbers .section-label,
+.numbers-heading .section-label,
+.pole-content .section-label,
+.smart-sampa-text .section-label,
+.intercom-future-text .section-label,
+.cta-content .section-label,
+.final-cta-content .section-label {
+    color: #66CCFF !important;
 }
 
 /* Interfone ilustrativo */
@@ -4153,11 +4170,13 @@ button:focus-visible {
 }
 
 
+
 /* =========================================
-   CMPORT - CORREÇÃO FINAL DE CONTRASTE
+   CMPORT - AJUSTES FINAIS DE CONTRASTE
+   Títulos em fundos azuis e página Quem Somos
    ========================================= */
 
-/* Títulos em fundos escuros */
+/* Títulos que aparecem sobre fundos escuros */
 .hero h1,
 .page-hero h1,
 .page-hero h2,
@@ -4165,54 +4184,61 @@ button:focus-visible {
 .maintenance h2,
 .maintenance-section h2,
 .company-numbers h2,
-.pole-section h2,
+.numbers-heading h2,
 .pole-content h2,
+.app-content h2,
+.smart-sampa-text h2,
+.intercom-future-text h2,
 .cta-content h2,
-.final-cta-content h2 {
+.final-cta-content h2,
+.about-numbers h2 {
     color: #FFFFFF !important;
 }
 
-/* Identificações de seção em fundos escuros */
-.hero .section-label,
-.page-hero .section-label,
-.other-solutions .section-label,
-.maintenance .section-label,
-.maintenance-section .section-label,
-.company-numbers .section-label,
-.pole-section .section-label,
-.pole-content .section-label,
-.cta-content .section-label,
-.final-cta-content .section-label {
-    color: #66CCFF !important;
+/* Textos de apoio dentro das seções escuras */
+.hero p,
+.page-hero p,
+.other-solutions p,
+.maintenance p,
+.maintenance-section p,
+.company-numbers p,
+.numbers-heading p,
+.pole-content p,
+.app-content p,
+.smart-sampa-text p,
+.intercom-future-text p,
+.cta-content p,
+.final-cta-content p,
+.about-numbers p {
+    color: rgba(255, 255, 255, 0.82);
 }
 
-/* Títulos em fundos claros */
-.intro h2,
-.intro-section h2,
-.services h2,
-.solutions-section h2,
-.why-cmport h2,
-.contact-section h2,
-.contact-services h2,
-.integrated-project h2,
-.app-section h2,
-.smart-sampa-section h2,
-.inspection-section h2,
-.about-mission h2 {
-    color: #234465;
+/* Página Quem Somos: azul dentro da identidade visual CMPORT */
+.about-intro-visual {
+    background: linear-gradient(145deg, #234465, #1B354F) !important;
 }
 
-/* Identificação das seções claras */
-.intro .section-label,
-.intro-section .section-label,
-.services .section-label,
-.solutions-section .section-label,
-.why-cmport .section-label,
-.contact-section .section-label,
-.contact-services .section-label,
-.integrated-project .section-label,
-.app-section .section-label,
-.smart-sampa-section .section-label,
-.inspection-section .section-label {
-    color: #234465;
+.about-highlight-visual {
+    background: linear-gradient(145deg, #1B354F, #234465) !important;
+}
+
+.about-highlight {
+    background: #FFFFFF !important;
+}
+
+.about-numbers {
+    background: #234465 !important;
+}
+
+.about-mission,
+.about-commitment {
+    background: #F4F6FA;
+}
+
+/* Preserva o contraste dos títulos nas seções claras de Quem Somos */
+.about-intro-text h2,
+.about-highlight-content h2,
+.about-commitment h2,
+.about-value-card h3 {
+    color: #234465 !important;
 }
